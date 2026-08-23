@@ -15,6 +15,7 @@ expenses = [
     ("Groceries", 42.50),
     ("Transport", 18.00),
     ("Books", 27.99),
+    ("Snacks", 6.25),
     ("Coffee", 4.75),
 ]
 
